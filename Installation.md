@@ -37,8 +37,41 @@ Once done, insert `ensure PF-vMenu` into your server.cfg where the ensure lines 
 
 5. Once done, boot up your server, go in game, and that's it! You're now utilizing PF-vMenu.
 
+***
+
+
 # Migrating from Vespura's vMenu
-WIP.
+Want to migrate from Vespura's vMenu into PF-vMenu? No problem.
+
+1. Go to the [releases page](https://github.com/ProjectFairnessLabs/PF-vMenu/releases) and download the 7Z file. DO NOT DOWNLOAD THE SOURCE CODE. THIS IS NOT HOW YOU INSTALL vMenu.
+![image](https://github.com/ProjectFairnessLabs/PF-vMenu/assets/95391751/30325cd9-eb64-469b-9d7e-ebb64f79fd1f)
+
+2. Select the vMenuClient.net.dll, vMenuServer.net.dll and fxmanifest.lua files and extract them.
+![image](https://github.com/ProjectFairnessLabs/PF-vMenu/assets/95391751/9de73e39-2c90-43b0-ab43-28141b0d1811)
+![image](https://github.com/ProjectFairnessLabs/PF-vMenu/assets/95391751/e96ae04b-6825-48f9-bb17-706e921cb160)
+
+3. Open your addons.json, and you should see this. (for example, this is stock vMenu)
+![image](https://github.com/ProjectFairnessLabs/PF-vMenu/assets/95391751/d0f7fc14-d974-4af9-a265-0541c1c7ac1c)
+
+4. Highlight this from your PF-vMenu addons.json and add them to your current addons.json file. Then save.
+
+![image](https://github.com/ProjectFairnessLabs/PF-vMenu/assets/95391751/f4afcfe4-a4ab-4ef7-85b6-ed93b40833d1)
+
+5. Open your permissions.cfg file, underneath `# add_ace builtin.everyone "vMenu.WeaponOptions.CombatShotgun" allow # xmas 2020 dlc (2189)` add these lines from the downloaded PF-vMenu.cfg
+
+![image](https://github.com/ProjectFairnessLabs/PF-vMenu/assets/95391751/88a65472-99d9-4a1d-ac6c-bf3ec6dc1d31)
+
+In that same file, go to line 529 "VOICE CHAT OPTIONS MENU". Make sure it's setup like this.
+![image](https://github.com/ProjectFairnessLabs/PF-vMenu/assets/95391751/85511c9a-40e2-41a7-9ef2-b04aeb20157d)
+
+Lastly, make a new line with these entries underneath the voice chat options.
+![image](https://github.com/ProjectFairnessLabs/PF-vMenu/assets/95391751/f53732b9-35d7-4c68-b30f-e370b16b4c85)
+
+And that's it! You finally updated your legacy vMenu into the PF-vMenu!
+
+***
 
 # Updating PF-vMenu
-WIP.
+Updating PF-vMenu is a breeze. Just insert new lines as shown per new GTA build, and done. At the moment of this writing (19/06/2023), [PF-vMenu v3.5.1 (v0.1.2)](https://github.com/ProjectFairnessLabs/PF-vMenu/releases/tag/v3.5.1-PF-0.1.2) is the latest build of PF-vMenu.
+
+Updated vMenu here: (if it comes out, goofy)
