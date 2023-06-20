@@ -5,6 +5,7 @@ If this is your first time installing PF-vMenu, then this is for you!
 
 
 1. Go to the [releases page](https://github.com/ProjectFairnessLabs/PF-vMenu/releases) and download the 7Z file. DO NOT DOWNLOAD THE SOURCE CODE. THIS IS NOT HOW YOU INSTALL vMenu.
+
 ![image](https://github.com/ProjectFairnessLabs/PF-vMenu/assets/95391751/30325cd9-eb64-469b-9d7e-ebb64f79fd1f)
 
 
