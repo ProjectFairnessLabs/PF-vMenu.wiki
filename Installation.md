@@ -73,6 +73,6 @@ And that's it! You finally updated your legacy vMenu into the PF-vMenu!
 ***
 
 # Updating PF-vMenu
-Updating PF-vMenu is a breeze. Just insert new lines as shown per new GTA build, and done. At the moment of this writing (19/06/2023), [PF-vMenu v3.5.1 (v0.1.2)](https://github.com/ProjectFairnessLabs/PF-vMenu/releases/tag/v3.5.1-PF-0.1.2) is the latest build of PF-vMenu.
+Updating PF-vMenu is a breeze. Just insert new lines as shown per new builds, and done. At the moment of this writing (19/06/2023), [PF-vMenu v3.5.1 (v0.1.2)](https://github.com/ProjectFairnessLabs/PF-vMenu/releases/tag/v3.5.1-PF-0.1.2) is the latest build of PF-vMenu.
 
 Updated vMenu here: (if it comes out, goofy)
