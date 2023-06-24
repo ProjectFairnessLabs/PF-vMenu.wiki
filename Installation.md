@@ -44,7 +44,7 @@ Once done, insert `ensure PF-vMenu` into your server.cfg where the ensure lines 
 # Migrating from Vespura's vMenu
 Want to migrate from Vespura's vMenu into PF-vMenu? No problem.
 
-1. Go to the [releases page](https://github.com/ProjectFairnessLabs/PF-vMenu/releases) and download the 7Z file. DO NOT DOWNLOAD THE SOURCE CODE. THIS IS NOT HOW YOU INSTALL vMenu.
+1. Go to the [releases page](https://github.com/ProjectFairnessLabs/PF-vMenu/releases/tag/v3.5.1-PF-0.1.2) and download the 7Z file of PF-vMenu 3.5.1-PF 0.1.2. DO NOT DOWNLOAD THE SOURCE CODE. THIS IS NOT HOW YOU INSTALL vMenu.
 ![image](https://github.com/ProjectFairnessLabs/PF-vMenu/assets/95391751/30325cd9-eb64-469b-9d7e-ebb64f79fd1f)
 
 2. Select the vMenuClient.net.dll, vMenuServer.net.dll and fxmanifest.lua files and extract them.
