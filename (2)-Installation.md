@@ -75,7 +75,7 @@ And that's it! You finally updated your legacy vMenu into the PF-vMenu!
 # Updating PF-vMenu
 Updating PF-vMenu is a breeze. Just insert new lines as shown per new builds, and done.
 
-While PF-v0.1.3 is still being worked on, it is HEAVILY required for you to upgrade to the latest PF-v0.1.2 version as it is the base of the menus. If you're on PF-v0.1.2, there is no need to upgrade to the same version. However, when PF-v0.1.3 is released, there will be an added/optional .txt file so you can add them to your permissions.cfg file. 
+While PF-vMenu v1.1.3 is still being worked on, it is HEAVILY required for you to upgrade to the latest vMenu v3.5.1-PF 0.1.2 version as it is the base of the menus. If you're on vMenu v3.5.1-PF 0.1.2, there is no need to upgrade to the same version. However, when PF-vMenu v1.1.3 is released, there will be an added/optional .txt file so you can add them to your permissions.cfg file. 
 
 The plan is to include a previous version to the current version upgrade, in the form of a text file. This is still not finalized. 
 
